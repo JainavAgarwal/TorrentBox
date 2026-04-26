@@ -1,0 +1,33 @@
+# Android / Gradle
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.idea/
+.DS_Store
+/build
+/app/build
+build/
+/captures
+.externalNativeBuild
+.cxx
+.kotlin/
+
+# Compiled binaries — use GitHub Releases instead
+*.apk
+*.aab
+*.ap_
+*.idsig
+output.json
+output-metadata.json
+
+# Signing — never commit
+*.keystore
+*.jks
+keystore.properties
+key.properties
+
+# Logs / temp
+*.log
+*.hprof
+tmp/

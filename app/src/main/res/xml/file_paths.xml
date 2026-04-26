@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!--
+        Granted file paths for opening received files with other apps via FileProvider.
+
+        - external-files-path:  getExternalFilesDir(null) — sandbox fallback when
+                                the public Download directory isn't writable.
+        - external-path:        external storage root; covers
+                                /storage/emulated/0/Download/TorrentBox which is
+                                the preferred destination.
+    -->
+    <external-files-path name="app_external_files" path="." />
+    <external-path name="external_root" path="." />
+</paths>
